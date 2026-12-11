@@ -1,28 +1,48 @@
 # Dependencies
 node_modules/
-frontend/node_modules/
+.pnp/
+.pnp.js
 
-# Build output
-dist/
-build/
-frontend/dist/
+# Build and generated output
+/dist/
+/build/
+/.output/
+/.nitro/
+/.vinxi/
+/.tanstack/
+*.tsbuildinfo
 
-# Environment variables
+# Environment and secrets
 .env
 .env.*
 !.env.example
 
-# TypeScript
-*.tsbuildinfo
-
 # Logs
 *.log
 npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
-# IDE and editor
+# Test coverage
+coverage/
+.nyc_output/
+
+# Package-manager caches
+.bun/
+
+# Editor and OS files
 .vscode/
 .idea/
-
-# Operating system
 .DS_Store
 Thumbs.db
+
+# Temporary and cache files
+*.tmp
+*.temp
+.cache/
+.eslintcache
+.prettier-cache
+
+# Lovable metadata
+.lovable/
